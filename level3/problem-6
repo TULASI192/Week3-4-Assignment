@@ -1,0 +1,38 @@
+public class AllVariablesExample {
+    public static void main(String[] args) {
+
+        // Fixed values (if any)
+        String message1 = "Enter first number: ";
+        String message2 = "Enter second number: ";
+
+        // Creating Scanner object
+        Scanner sc = new Scanner(System.in);
+
+        // User input variables
+        System.out.print(message1);
+        double number1 = sc.nextDouble();
+
+        System.out.print(message2);
+        double number2 = sc.nextDouble();
+
+        // Result variables
+        double addition = number1 + number2;
+        double subtraction = number1 - number2;
+        double multiplication = number1 * number2;
+        double division = number1 / number2;
+
+        // Output variables
+        String result1 = "Addition = " + addition;
+        String result2 = "Subtraction = " + subtraction;
+        String result3 = "Multiplication = " + multiplication;
+        String result4 = "Division = " + division;
+
+        // Display results
+        System.out.println(result1);
+        System.out.println(result2);
+        System.out.println(result3);
+        System.out.println(result4);
+
+        sc.close();
+    }
+}
